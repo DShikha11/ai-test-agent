@@ -1,0 +1,21 @@
+{
+  "name": "ai-test-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "tsx agent.ts --demo",
+    "agent": "tsx agent.ts",
+    "report": "playwright show-report"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}

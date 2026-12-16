@@ -1,0 +1,10 @@
+{
+  "tests": [
+    { "title": "age 49 pays the normal premium", "name": "Asha", "age": 49, "cover": 100000, "expected": "200" },
+    { "title": "age 50 pays 1.5 times more", "name": "Asha", "age": 50, "cover": 100000, "expected": "300" },
+    { "title": "age 17 is refused", "name": "Asha", "age": 17, "cover": 100000, "expected": "Age must be 18 to 70" },
+    { "title": "age 71 is refused", "name": "Asha", "age": 71, "cover": 100000, "expected": "Age must be 18 to 70" },
+    { "title": "cover 9999 is refused", "name": "Asha", "age": 35, "cover": 9999, "expected": "Cover must be 10000 to 1000000" },
+    { "title": "blank name is refused", "name": " ", "age": 35, "cover": 100000, "expected": "Customer name is required" }
+  ]
+}

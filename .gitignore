@@ -1,0 +1,4 @@
+node_modules/
+generated.spec.ts
+playwright-report/
+test-results/
